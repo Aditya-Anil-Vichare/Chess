@@ -1116,12 +1116,9 @@ bool King(
             for (int i=-1; i<=1; i++){
                 for (int j=-1; j<=1; j++){
                     if(X+i==x && Y+j==y) continue;
-
-                    printf("(%d, %d)\n\n", X+i, Y+j);
-
+		
                     if ((position[X+i][Y+j]/10)%10 == 0 && position[X+i][Y+j] != EMPTY){
                         king_in_nbhd = 1;
-                        printf("Yo\n\n");
                         return 0;
                     }
                 }
